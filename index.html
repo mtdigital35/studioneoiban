@@ -96,44 +96,38 @@
             background: linear-gradient(90deg, transparent, rgba(155, 129, 89, 0.65), transparent);
         }
     </style>
-<style id="mt-digital-mobile-ad-style">
-.mt-digital-ad-mobile {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 4px 8px;
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 100%;
-    margin: 0 auto 1rem;
-    padding: 0.5rem 0.7rem;
-    border: 1px solid rgba(148, 163, 184, 0.3);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.035);
-    color: inherit;
-    font: 600 11px/1.35 system-ui, sans-serif;
-    text-align: center;
-    overflow-wrap: anywhere;
-}
-.mt-digital-ad-mobile-label {
-    font-weight: 800;
-    letter-spacing: 0.055em;
-}
-.mt-digital-ad-mobile a {
-    color: inherit;
-    font-weight: 800;
-    white-space: nowrap;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
+
+<style id="mt-digital-mobile-compact-style">
 @media (max-width: 639px) {
-    .mt-digital-ad-mobile { display: flex; }
-    .mt-ad-original { display: none !important; }
+    body { padding: 8px !important; }
+    header { margin-bottom: 0.5rem !important; }
+    button[data-copy] {
+        padding-top: 0.625rem !important;
+        padding-bottom: 0.625rem !important;
+    }
+    .copy-box { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+    footer, .mt-signature-row {
+        margin-top: 0.5rem !important;
+        padding-top: 0.4rem !important;
+        padding-bottom: 0.4rem !important;
+    }
+    [class~="space-y-3.5"] > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.5rem !important;
+    }
+    [class~="gap-2.5"] { gap: 0.5rem !important; }
+    body.compact-mobile .copy-box { padding-top: 4px !important; padding-bottom: 4px !important; }
+    body.compact-mobile [class~="space-y-2.5"] > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem !important; }
+    body.compact-mobile [class~="mb-4"] { margin-bottom: 0.375rem !important; }
+    body.compact-mobile .divider-line { margin-top: 0.25rem !important; margin-bottom: 0.25rem !important; }
+    body.compact-mobile main[class~="p-4"], body.compact-mobile section[class~="p-4"] { padding: 0.75rem !important; }
+    .border-t[class~="mt-5"], .border-t[class~="mt-6"] {
+        margin-top: 0.5rem !important;
+        padding-top: 0.4rem !important;
+    }
 }
 </style>
 </head>
-<body class="text-[#2E2D2B] flex flex-col items-center justify-center p-3.5 sm:p-7 antialiased selection:bg-[#9B8159] selection:text-white relative">
+<body class="text-[#2E2D2B] flex flex-col items-center justify-center p-3.5 sm:p-7 antialiased selection:bg-[#9B8159] selection:text-white relative compact-mobile">
 
     <!-- Arka Plan İnce Estetik Kavisler (Salon Dokusu) -->
     <svg class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-45" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -211,10 +205,7 @@
                 </text>
             </svg>
         </header>
-<div class="mt-digital-ad-mobile" role="note" aria-label="MT Digital tasarım ve iletişim bilgisi">
-    <span class="mt-digital-ad-mobile-label">TASARIM: MT DIGITAL</span>
-    <a href="tel:+905336940251" aria-label="MT Digital'i 0533 694 02 51 numarasından ara">0533 694 02 51</a>
-</div>
+
 
         <!-- Lüks Fildişi-Beyaz Banka Hesap Bilgileri Kartı -->
         <main class="w-full salon-card rounded-3xl p-4 sm:p-6">
@@ -456,12 +447,8 @@
             </section>
 
             <!-- Alt Bilgilendirme Notu -->
-            <div class="mt-5 pt-3.5 border-t border-[#9B8159]/15 text-center sm:text-left">
-                <p class="text-[11px] text-[#4A4947]/80 leading-relaxed">
-                    Herhangi bir IBAN'a dokunduğunuzda mobil bankacılığa doğrudan yapıştırmanız için <strong class="font-semibold text-[#7F6844]">boşluksuz</strong> kopyalanır.
-                </p>
-            </div>
-        <footer class="mt-5 pt-3.5 border-t border-[#9B8159]/15 text-[#4A4947]/80 text-center text-[11px] mt-ad-original">TASARIM: MT DIGITAL 05336940251</footer>
+
+        <footer class="mt-5 pt-3.5 border-t border-[#9B8159]/15 text-[#4A4947]/80 text-center text-[11px] mt-signature-row">TASARIM: MT DIGITAL 05336940251</footer>
         </main>
     </div>
 
